@@ -1,0 +1,1 @@
+{"nodes": [{"id": "pkg_silk_theme", "label": "silk-theme", "file_type": "code", "type": "package", "ecosystem": "cargo", "source_file": "crates/silk-theme/Cargo.toml", "source_location": "L1"}], "edges": []}

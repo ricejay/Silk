@@ -1,0 +1,12 @@
+[package]
+name = "silk-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+eframe = "0.37"
+rfd = "0.18"
+silk-core = { path = "../silk-core" }
+silk-syntax = { path = "../silk-syntax" }
+silk-theme = { path = "../silk-theme" }

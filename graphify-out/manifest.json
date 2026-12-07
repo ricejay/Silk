@@ -1,0 +1,357 @@
+{
+  "Cargo.toml": {
+    "mtime": 1795661199.5717516,
+    "seen": 1796642421.5735738,
+    "ast_hash": "72f6ff885eca7c901c882101683c8952",
+    "semantic_hash": "72f6ff885eca7c901c882101683c8952",
+    "ast_empty": true
+  },
+  "crates/silk-app/Cargo.toml": {
+    "mtime": 1795661201.0021324,
+    "seen": 1796642421.5735877,
+    "ast_hash": "a37c7afbf0bb7f05919a438ecf78f9c0",
+    "semantic_hash": "a37c7afbf0bb7f05919a438ecf78f9c0"
+  },
+  "crates/silk-app/src/activity_bar.rs": {
+    "mtime": 1796439712.8021631,
+    "seen": 1796642421.57475,
+    "ast_hash": "3579aed0318a7922b15907c0365a76d8",
+    "semantic_hash": "3579aed0318a7922b15907c0365a76d8"
+  },
+  "crates/silk-app/src/app.rs": {
+    "mtime": 1796641658.6240225,
+    "seen": 1796642421.575792,
+    "ast_hash": "66f72cea5a37d4619fbf1e5aec71f195",
+    "semantic_hash": "66f72cea5a37d4619fbf1e5aec71f195"
+  },
+  "crates/silk-app/src/bottom_panel.rs": {
+    "mtime": 1796440158.7655435,
+    "seen": 1796642421.5767958,
+    "ast_hash": "f609580009ce2d4d99a9a71c36c7b16b",
+    "semantic_hash": "f609580009ce2d4d99a9a71c36c7b16b"
+  },
+  "crates/silk-app/src/commands.rs": {
+    "mtime": 1796568924.1239958,
+    "seen": 1796642421.5778658,
+    "ast_hash": "5e1c748bd7a3f73c6f25a7d1cfae1b05",
+    "semantic_hash": "5e1c748bd7a3f73c6f25a7d1cfae1b05"
+  },
+  "crates/silk-app/src/dialogs.rs": {
+    "mtime": 1795935000.6671762,
+    "seen": 1796642421.5788817,
+    "ast_hash": "cbd04cc9b938d3e97d93ea8f58eaf599",
+    "semantic_hash": "cbd04cc9b938d3e97d93ea8f58eaf599"
+  },
+  "crates/silk-app/src/editor_view.rs": {
+    "mtime": 1796598875.071088,
+    "seen": 1796642421.5798426,
+    "ast_hash": "554fa9bbd14e267abe53725b0698d1af",
+    "semantic_hash": "554fa9bbd14e267abe53725b0698d1af"
+  },
+  "crates/silk-app/src/editor_view/input.rs": {
+    "mtime": 1795974066.391503,
+    "seen": 1796642421.5803483,
+    "ast_hash": "d732bfdaf0b96be787ebda6755d09bc0",
+    "semantic_hash": "d732bfdaf0b96be787ebda6755d09bc0"
+  },
+  "crates/silk-app/src/editor_view/layout.rs": {
+    "mtime": 1796351488.8752482,
+    "seen": 1796642421.5807867,
+    "ast_hash": "1a48d2227d4c8cc52f499c4d753aae5e",
+    "semantic_hash": "1a48d2227d4c8cc52f499c4d753aae5e"
+  },
+  "crates/silk-app/src/editor_view/paint.rs": {
+    "mtime": 1796598879.2376845,
+    "seen": 1796642421.5812159,
+    "ast_hash": "2fc2427e5552d067ccadcdafe32fa6f9",
+    "semantic_hash": "2fc2427e5552d067ccadcdafe32fa6f9"
+  },
+  "crates/silk-app/src/explorer.rs": {
+    "mtime": 1796568447.8160493,
+    "seen": 1796642421.5820973,
+    "ast_hash": "0f99688ec7ed63627881949f7a4ae804",
+    "semantic_hash": "0f99688ec7ed63627881949f7a4ae804"
+  },
+  "crates/silk-app/src/file_dialog.rs": {
+    "mtime": 1796598863.389328,
+    "seen": 1796642421.5827003,
+    "ast_hash": "138febd4504070f91aaae25fbefea171",
+    "semantic_hash": "138febd4504070f91aaae25fbefea171"
+  },
+  "crates/silk-app/src/file_tree.rs": {
+    "mtime": 1795923570.5559187,
+    "seen": 1796642421.5832427,
+    "ast_hash": "5a8d39e4b33d2dd43600b2af17e4b9ea",
+    "semantic_hash": "5a8d39e4b33d2dd43600b2af17e4b9ea"
+  },
+  "crates/silk-app/src/find_bar.rs": {
+    "mtime": 1796598848.0699937,
+    "seen": 1796642421.584186,
+    "ast_hash": "e9ed9363765d76485bb4e289bfbfbec4",
+    "semantic_hash": "e9ed9363765d76485bb4e289bfbfbec4"
+  },
+  "crates/silk-app/src/fonts.rs": {
+    "mtime": 1796351523.2438264,
+    "seen": 1796642421.5850453,
+    "ast_hash": "02a7a1f7e41eb781f700a21447f4b67e",
+    "semantic_hash": "02a7a1f7e41eb781f700a21447f4b67e"
+  },
+  "crates/silk-app/src/fs_ops.rs": {
+    "mtime": 1795923567.5181584,
+    "seen": 1796642421.5861526,
+    "ast_hash": "f381954db7da25276c7df3f27797385b",
+    "semantic_hash": "f381954db7da25276c7df3f27797385b"
+  },
+  "crates/silk-app/src/icons.rs": {
+    "mtime": 1796440163.6634018,
+    "seen": 1796642421.5873005,
+    "ast_hash": "15149eac477db906588a22f603104e2a",
+    "semantic_hash": "15149eac477db906588a22f603104e2a"
+  },
+  "crates/silk-app/src/main.rs": {
+    "mtime": 1796568454.8864138,
+    "seen": 1796642421.588565,
+    "ast_hash": "f50206b79c58efb29fe1004ebcd587d9",
+    "semantic_hash": "f50206b79c58efb29fe1004ebcd587d9"
+  },
+  "crates/silk-app/src/menu.rs": {
+    "mtime": 1796126556.518673,
+    "seen": 1796642421.5896845,
+    "ast_hash": "9144cc49a15d2bc8f504f2bc30ded1da",
+    "semantic_hash": "9144cc49a15d2bc8f504f2bc30ded1da"
+  },
+  "crates/silk-app/src/modal.rs": {
+    "mtime": 1796126556.5222316,
+    "seen": 1796642421.590587,
+    "ast_hash": "ef80ce5eab9407af19258cddb3eefda7",
+    "semantic_hash": "ef80ce5eab9407af19258cddb3eefda7"
+  },
+  "crates/silk-app/src/palette.rs": {
+    "mtime": 1796534545.2560363,
+    "seen": 1796642421.5917292,
+    "ast_hash": "ac73649473e52568d91bd57a77a1937d",
+    "semantic_hash": "ac73649473e52568d91bd57a77a1937d"
+  },
+  "crates/silk-app/src/reveal.rs": {
+    "mtime": 1796568901.3575425,
+    "seen": 1796642421.592468,
+    "ast_hash": "e0b0ca99d0c8c028974d46fdafd22002",
+    "semantic_hash": "e0b0ca99d0c8c028974d46fdafd22002"
+  },
+  "crates/silk-app/src/settings.rs": {
+    "mtime": 1796351540.3652437,
+    "seen": 1796642421.5931056,
+    "ast_hash": "83c87741046882edf9f9e270a55778a3",
+    "semantic_hash": "83c87741046882edf9f9e270a55778a3"
+  },
+  "crates/silk-app/src/sidebar.rs": {
+    "mtime": 1796439741.6488829,
+    "seen": 1796642421.593732,
+    "ast_hash": "0b95825b46674428b6b3f67e478286f4",
+    "semantic_hash": "0b95825b46674428b6b3f67e478286f4"
+  },
+  "crates/silk-app/src/split.rs": {
+    "mtime": 1796568464.1367326,
+    "seen": 1796642421.5942535,
+    "ast_hash": "2f282c1ff0f80851c21e75f8822213d4",
+    "semantic_hash": "2f282c1ff0f80851c21e75f8822213d4"
+  },
+  "crates/silk-app/src/status_bar.rs": {
+    "mtime": 1796641652.2682235,
+    "seen": 1796642421.594822,
+    "ast_hash": "ac80745e30fe619bb00a4535db403131",
+    "semantic_hash": "ac80745e30fe619bb00a4535db403131"
+  },
+  "crates/silk-app/src/syntax.rs": {
+    "mtime": 1795974058.4169118,
+    "seen": 1796642421.5956426,
+    "ast_hash": "863d796b4e8310b4e500390525b9d3f4",
+    "semantic_hash": "863d796b4e8310b4e500390525b9d3f4"
+  },
+  "crates/silk-app/src/tab_bar.rs": {
+    "mtime": 1796568472.018108,
+    "seen": 1796642421.5964792,
+    "ast_hash": "5f580b35fdb27773fbce35c8f7514b8a",
+    "semantic_hash": "5f580b35fdb27773fbce35c8f7514b8a"
+  },
+  "crates/silk-app/src/test_support.rs": {
+    "mtime": 1795661653.1257324,
+    "seen": 1796642421.5973752,
+    "ast_hash": "861bc240871f6108ded975838cec28d4",
+    "semantic_hash": "861bc240871f6108ded975838cec28d4"
+  },
+  "crates/silk-app/src/theming.rs": {
+    "mtime": 1796598841.2027743,
+    "seen": 1796642421.5982697,
+    "ast_hash": "8ab5ed7203015493055ac08e95517d55",
+    "semantic_hash": "8ab5ed7203015493055ac08e95517d55"
+  },
+  "crates/silk-app/src/title_bar.rs": {
+    "mtime": 1796568482.925043,
+    "seen": 1796642421.599134,
+    "ast_hash": "f224e6137625726a10253d92bd168f25",
+    "semantic_hash": "f224e6137625726a10253d92bd168f25"
+  },
+  "crates/silk-app/src/tree_menu.rs": {
+    "mtime": 1796126556.538221,
+    "seen": 1796642421.6013706,
+    "ast_hash": "59c887740a9bf018a825ea986019c8fb",
+    "semantic_hash": "59c887740a9bf018a825ea986019c8fb"
+  },
+  "crates/silk-app/src/unsaved.rs": {
+    "mtime": 1796598869.5233274,
+    "seen": 1796642421.6024084,
+    "ast_hash": "7ba2affc74b02b843ce25440a4517f7f",
+    "semantic_hash": "7ba2affc74b02b843ce25440a4517f7f"
+  },
+  "crates/silk-app/src/window_controls.rs": {
+    "mtime": 1795835913.4862702,
+    "seen": 1796642421.6035113,
+    "ast_hash": "f5efa80586972cef5f0e33624b510671",
+    "semantic_hash": "f5efa80586972cef5f0e33624b510671"
+  },
+  "crates/silk-app/src/window_frame.rs": {
+    "mtime": 1795797220.5072327,
+    "seen": 1796642421.6044831,
+    "ast_hash": "f4d218e51e46dc49b0a6f4053954cf44",
+    "semantic_hash": "f4d218e51e46dc49b0a6f4053954cf44"
+  },
+  "crates/silk-app/src/workspace.rs": {
+    "mtime": 1796568492.0488758,
+    "seen": 1796642421.605589,
+    "ast_hash": "f2a5a9d34f2c5af7c21a272f1908fd5b",
+    "semantic_hash": "f2a5a9d34f2c5af7c21a272f1908fd5b"
+  },
+  "crates/silk-core/Cargo.toml": {
+    "mtime": 1795661200.4285965,
+    "seen": 1796642421.6066496,
+    "ast_hash": "8e7c0e797e9cbe009a9c3f01afba4e5f",
+    "semantic_hash": "8e7c0e797e9cbe009a9c3f01afba4e5f"
+  },
+  "crates/silk-core/src/buffer.rs": {
+    "mtime": 1795661200.6611345,
+    "seen": 1796642421.6076546,
+    "ast_hash": "6c91e6759fc6fc39efa094097cdd5eb5",
+    "semantic_hash": "6c91e6759fc6fc39efa094097cdd5eb5"
+  },
+  "crates/silk-core/src/document.rs": {
+    "mtime": 1796568383.721846,
+    "seen": 1796642421.608635,
+    "ast_hash": "1f54378eb6bb08bab0685349cbaacc54",
+    "semantic_hash": "1f54378eb6bb08bab0685349cbaacc54"
+  },
+  "crates/silk-core/src/editor.rs": {
+    "mtime": 1796129210.5815258,
+    "seen": 1796642421.6097095,
+    "ast_hash": "c2e73d43dcd2c583f996a7a556eb100a",
+    "semantic_hash": "c2e73d43dcd2c583f996a7a556eb100a"
+  },
+  "crates/silk-core/src/fuzzy.rs": {
+    "mtime": 1796534502.7389743,
+    "seen": 1796642421.6107264,
+    "ast_hash": "b3059e198aad75437d3906ad8b495526",
+    "semantic_hash": "b3059e198aad75437d3906ad8b495526"
+  },
+  "crates/silk-core/src/indent.rs": {
+    "mtime": 1795974047.3513558,
+    "seen": 1796642421.61184,
+    "ast_hash": "5a906734f483177b669cf5ec2da64a0c",
+    "semantic_hash": "5a906734f483177b669cf5ec2da64a0c"
+  },
+  "crates/silk-core/src/lib.rs": {
+    "mtime": 1796534525.3089027,
+    "seen": 1796642421.6128325,
+    "ast_hash": "5bc7024c7fbf4059e23a52ce443db048",
+    "semantic_hash": "5bc7024c7fbf4059e23a52ce443db048"
+  },
+  "crates/silk-core/src/search.rs": {
+    "mtime": 1796128365.8663163,
+    "seen": 1796642421.6140225,
+    "ast_hash": "eb97b9b4b9647585116da3ef6e97baa4",
+    "semantic_hash": "eb97b9b4b9647585116da3ef6e97baa4"
+  },
+  "crates/silk-core/src/words.rs": {
+    "mtime": 1796106217.4780197,
+    "seen": 1796642421.615059,
+    "ast_hash": "1932b4b0625f5c1f734d127a2050de37",
+    "semantic_hash": "1932b4b0625f5c1f734d127a2050de37"
+  },
+  "crates/silk-syntax/Cargo.toml": {
+    "mtime": 1795661201.5486875,
+    "seen": 1796642421.6162007,
+    "ast_hash": "8a82637b9e313f68ced57f9fda65c08d",
+    "semantic_hash": "8a82637b9e313f68ced57f9fda65c08d"
+  },
+  "crates/silk-syntax/src/group.rs": {
+    "mtime": 1795661201.5947342,
+    "seen": 1796642421.6166425,
+    "ast_hash": "f908ae3dc50681f3d7880e3e9c1409c4",
+    "semantic_hash": "f908ae3dc50681f3d7880e3e9c1409c4"
+  },
+  "crates/silk-syntax/src/highlighter.rs": {
+    "mtime": 1795661201.6746614,
+    "seen": 1796642421.6181786,
+    "ast_hash": "a8fc038ec39d7268c98dbbece35e7546",
+    "semantic_hash": "a8fc038ec39d7268c98dbbece35e7546"
+  },
+  "crates/silk-syntax/src/language.rs": {
+    "mtime": 1796641670.4084618,
+    "seen": 1796642421.6189182,
+    "ast_hash": "52ae1ef81849b73fde30cf215bd2c300",
+    "semantic_hash": "52ae1ef81849b73fde30cf215bd2c300"
+  },
+  "crates/silk-syntax/src/lib.rs": {
+    "mtime": 1795661201.6207259,
+    "seen": 1796642421.6193283,
+    "ast_hash": "b175cb56a812dc6cab3b8f30f8440271",
+    "semantic_hash": "b175cb56a812dc6cab3b8f30f8440271"
+  },
+  "crates/silk-theme/Cargo.toml": {
+    "mtime": 1795661200.7090173,
+    "seen": 1796642421.6197937,
+    "ast_hash": "142204f88debf26469e9167cab780da4",
+    "semantic_hash": "142204f88debf26469e9167cab780da4"
+  },
+  "crates/silk-theme/src/builtin.rs": {
+    "mtime": 1796203171.2234006,
+    "seen": 1796642421.620166,
+    "ast_hash": "fc2d4ec93b12269d71028b7f5317cb2f",
+    "semantic_hash": "fc2d4ec93b12269d71028b7f5317cb2f"
+  },
+  "crates/silk-theme/src/color.rs": {
+    "mtime": 1795661200.7889578,
+    "seen": 1796642421.620534,
+    "ast_hash": "6b0a955f961e76319b69b951405e37b1",
+    "semantic_hash": "6b0a955f961e76319b69b951405e37b1"
+  },
+  "crates/silk-theme/src/document.rs": {
+    "mtime": 1795661200.7609048,
+    "seen": 1796642421.620983,
+    "ast_hash": "f851d466a488a2c0cec9dec457f39bdc",
+    "semantic_hash": "f851d466a488a2c0cec9dec457f39bdc"
+  },
+  "crates/silk-theme/src/error.rs": {
+    "mtime": 1795661200.9270895,
+    "seen": 1796642421.6213727,
+    "ast_hash": "37963f8d59a38e39edd32b99bfaccf6a",
+    "semantic_hash": "37963f8d59a38e39edd32b99bfaccf6a"
+  },
+  "crates/silk-theme/src/groups.rs": {
+    "mtime": 1795700090.8395326,
+    "seen": 1796642421.6219134,
+    "ast_hash": "104c571b0875ec9911eedcbd789e45b2",
+    "semantic_hash": "104c571b0875ec9911eedcbd789e45b2"
+  },
+  "crates/silk-theme/src/lib.rs": {
+    "mtime": 1795661200.840396,
+    "seen": 1796642421.6223085,
+    "ast_hash": "d20575cd172fafd1b45b842e1e7a4cbe",
+    "semantic_hash": "d20575cd172fafd1b45b842e1e7a4cbe"
+  },
+  "crates/silk-theme/src/theme.rs": {
+    "mtime": 1796203171.2251217,
+    "seen": 1796642421.6227443,
+    "ast_hash": "0834cbd937af11d8c2cc3de3794de461",
+    "semantic_hash": "0834cbd937af11d8c2cc3de3794de461"
+  }
+}

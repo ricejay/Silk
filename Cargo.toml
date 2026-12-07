@@ -1,0 +1,7 @@
+[workspace]
+members = ["crates/silk-core", "crates/silk-theme", "crates/silk-syntax", "crates/silk-app"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
