@@ -1,6 +1,6 @@
 # Silk
 
-A lightweight code editor/IDE written entirely in Rust. Side project, not for production.
+A lightweight code editor/IDE written entirely in Rust.
 
 ## Crates
 
